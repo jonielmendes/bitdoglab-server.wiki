@@ -43,10 +43,10 @@ A segunda versão envia os dados para a nuvem usando o serviço ThingSpeak. A ca
 - 🔴 Estado dos botões em gráfico digital
 
 
-![Captura de tela 2025-05-10 011456](https://github.com/user-attachments/assets/6a7e8436-5c3d-47bf-8fcc-efde9f7bcb26)
-![Captura de tela 2025-05-10 170055](https://github.com/user-attachments/assets/31bb5f32-859b-4e70-8427-44579b367d09)
-![Captura de tela 2025-05-10 172014](https://github.com/user-attachments/assets/8b04af13-7b1a-4c26-971f-90bd6241c6c6)
-![Captura de tela 2025-05-10 011327](https://github.com/user-attachments/assets/c8b53752-8de7-4e22-8a0b-0731e7abdc40)
+![Captura de tela 2025-05-10 011456](https://github.com/user-attachments/assets/6da45d66-6e93-49a5-b7d9-95a2ecad4918)
+![Captura de tela 2025-05-10 170055](https://github.com/user-attachments/assets/7c11ee36-741f-4861-804b-b1f3104fcc72)
+![Captura de tela 2025-05-10 172014](https://github.com/user-attachments/assets/2177eadb-660a-4a8d-8de3-4651e7f7c71a)
+![Captura de tela 2025-05-10 011327](https://github.com/user-attachments/assets/98970607-5326-4116-8b22-33a29746dbee)
 
 # 🏭 Aplicação Simulada: Monitoramento Industrial
 
