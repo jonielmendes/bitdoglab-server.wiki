@@ -71,10 +71,11 @@ O projeto atendeu todos os objetivos e desafios:
 ✔️ Gráficos em tempo real
 
 
-![Captura de tela 2025-05-10 011355](https://github.com/user-attachments/assets/7320e6e6-d91b-4349-9c6e-11ee095ad7e4)
-![Captura de tela 2025-05-10 011429](https://github.com/user-attachments/assets/b1cf2cb8-88a1-41f8-b93e-d7c3ba75dff0)
-![Captura de tela 2025-05-10 011513](https://github.com/user-attachments/assets/b265d2dd-947f-43c7-bff8-3499630b19b0)
-![Captura de tela 2025-05-10 011529](https://github.com/user-attachments/assets/09337235-735f-437d-a6fc-fb4f407cf219)
+![Captura de tela 2025-05-10 011355](https://github.com/user-attachments/assets/d870cd97-1b7c-47d2-810d-387f94d5697d)
+![Captura de tela 2025-05-10 011429](https://github.com/user-attachments/assets/8c48d8f5-0df5-4c16-a2f0-fea31e8ac44a)
+![Captura de tela 2025-05-10 011513](https://github.com/user-attachments/assets/357378e6-25ec-49dd-80d7-bc087182604a)
+![Captura de tela 2025-05-10 011529](https://github.com/user-attachments/assets/61cf84f8-69db-45be-9356-7d4b0ccb1793)
 
 > Resultado: um sistema de IoT completo, funcional e com potencial de uso real.
+
 
